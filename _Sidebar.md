@@ -1,0 +1,1 @@
+[Socialt kontrakt](https://github.com/projectpaca/paca/blob/master/docs/socialt_kontrakt.md)
